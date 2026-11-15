@@ -1,6 +1,16 @@
 {
   "owner": "release-drafter",
   "repo": "release-drafter",
-  "version": "",
-  "url": "https://github.com/release-drafter/release-drafter"
+  "version": "v7.11.0",
+  "commit_sha": "d1a19e60e81a7e650d00a7de9277f87e439117ea",
+  "url": "https://github.com/release-drafter/release-drafter",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/release-drafter/release-drafter/v7.11.0/sha256-2eec6ded6ade8b9c0b94ea96dbfc4e14975b31baf512e360a3da1a74a71b6da1.tar.gz",
+    "sha256": "2eec6ded6ade8b9c0b94ea96dbfc4e14975b31baf512e360a3da1a74a71b6da1",
+    "size_bytes": 407629
+  }
 }
