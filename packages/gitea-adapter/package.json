@@ -1,0 +1,34 @@
+{
+  "name": "@release-drafter/gitea-adapter",
+  "version": "8.0.0",
+  "description": "Private Gitea REST forge adapter for Release Drafter core.",
+  "type": "module",
+  "engines": {
+    "node": ">=24.16.0"
+  },
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "types": {
+        "release-drafter-source": "./src/index.ts",
+        "default": "./dist/index.d.ts"
+      },
+      "release-drafter-source": "./src/index.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "test:run": "vp test run"
+  },
+  "license": "ISC",
+  "private": true,
+  "dependencies": {
+    "@release-drafter/core": "*",
+    "@release-drafter/rest-adapter": "*"
+  },
+  "devDependencies": {
+    "vite-plus": "1.10.0"
+  }
+}

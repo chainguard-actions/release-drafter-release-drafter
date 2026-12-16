@@ -1,0 +1,28 @@
+{
+  "$schema": "https://unpkg.com/knip@6/schema-jsonc.json",
+  "include": ["files", "dependencies", "devDependencies", "unlisted"],
+  "workspaces": {
+    ".": {
+      "project": ["src/**/*.{ts,tsx}", "*.{ts,mts,cts,js,mjs,cjs}"],
+      // Knip follows Vite+ tasks and pack entries, but not `vp test --config` yet.
+      "vitest": { "config": ["vitest.*.config.ts"] },
+    },
+    "packages/*": {
+      // Keep all private workspace source in scope for the strict dependency check.
+      "project": ["src/**/*.{ts,tsx}!"],
+    },
+    "packages/release-drafter": {
+      "project": ["src/**/*.{ts,tsx}"],
+      // External runtime imports come from bundled private adapters. The isolated
+      // package consumer tests verify these dependencies in the published bundle.
+      "ignoreDependencies": [
+        "@gitbeaker/rest",
+        "@octokit/core",
+        "@octokit/plugin-paginate-graphql",
+        "@octokit/plugin-paginate-rest",
+        "@octokit/plugin-rest-endpoint-methods",
+        "@octokit/plugin-retry",
+      ],
+    },
+  },
+}
